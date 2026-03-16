@@ -24,6 +24,6 @@ public class Conversao {
         // Recebe as moedas, ex: USD-BRL e faz requisição para a moneyAPI
         String valorMoedaConversoraAPI = MoneyAPI.sendRequestAPI(moedaOriginalSTRING, moedaConversoraSTRING);
 
-        return valorMoedaConversoraAPI.toString();
+        return valorMoedaConversoraAPI;
     }
 }

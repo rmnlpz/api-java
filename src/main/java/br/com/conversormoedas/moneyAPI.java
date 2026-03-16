@@ -19,7 +19,7 @@ public class MoneyAPI {
         // Define a URI da API.
         String URIdaAPI = "https://economia.awesomeapi.com.br/json/last/" + moedaConversora + "-" + moedaOriginal;
         
-        // Cria objeto request e emn seguida anexa a URI do JSON
+        // Cria objeto request e em seguida anexa a URI do JSON
         HttpRequest request = HttpRequest.newBuilder().uri( URI.create(URIdaAPI) ).build();    
         
         // manda a requisição pelo Cliente HTTP, de forma assíncrona, 

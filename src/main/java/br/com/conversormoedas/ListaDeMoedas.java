@@ -14,7 +14,7 @@ public class ListaDeMoedas {
             "Euro (EUR)",
             "Franco congolês (CDF)",
             "Libras Esterlinas (GBP)",
-            "Pesos Argentinos(ARS)",
+            "Pesos Argentinos (ARS)",
             "Pesos Chilenos (CLP)",
             "Real (BRL)",
             "Yen Japones (JPY)",
